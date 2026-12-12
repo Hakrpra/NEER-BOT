@@ -21,6 +21,7 @@ ESP32, two L298N motor drivers, two paddle wheel motors, one conveyor motor,
 - [ ] Prototype build
 - [ ] Water tank and pond testing
 - [ ] Validation with Azolla growers
+- [ ] ESP32 control code is included but not yet tested on hardware.
 
 ## Documents
 [Presentation](docs/NEER_BOT_Presentation.pdf)
