@@ -1,5 +1,3 @@
-# NEER-BOT
-Proposed smartphone-controlled floating robot for Azolla harvesting and floating waste collection in farm ponds.
 # NEER BOT
 Smart Aquatic Robot for Azolla Harvesting and Floating Waste Collection
 
